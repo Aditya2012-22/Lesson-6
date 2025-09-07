@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Lesson-6 Activity-2
+        </title>
+    </head>
+    <body>
+        <form action="/action_page.php" oninput="x.value=(parseInt(m1.value)+parseInt(m2.value))/2">
+        <fieldset>
+            <legend>
+                <b>Enter Your Marks</b>
+            </legend>
+            <label>Name:</label>
+            <input type="text" id="name"><br><br>
+            <label>
+                Enter Your Marks
+            </label>
+            <select name="Subject1">
+                <option value="Maths">Maths</option>
+                <option value="English">English</option>
+            </select>
+            <input type="number" id="m1" name="m1"><br><br>
+            <select name="subject2">
+                <option value="Maths">Maths</option>
+                <option value="English">English</option>
+            </select>
+            <input type="number" id="m2" name="m2"><br><br>
+            Average:<output name="x" for="m1 m2"></output>
+        </fieldset>
+    </form>
+    </body>
+</html>
